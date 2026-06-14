@@ -1,0 +1,37 @@
+# Auto-detect text files, convert line endings
+* text=auto
+
+# Rust
+*.rs text=auto eol=lf
+
+# Config / Data
+*.toml text=auto eol=lf
+*.lock text=auto eol=lf
+*.json text=auto eol=lf
+*.yml text=auto eol=lf
+*.yaml text=auto eol=lf
+
+# Documentation
+*.md text=auto eol=lf
+*.txt text=auto eol=lf
+LICENSE text=auto eol=lf
+
+# Scripts
+*.sh text=auto eol=lf
+*.bash text=auto eol=lf
+
+# Binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.svg binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.eot binary
+*.gz binary
+*.zip binary
+*.tar binary
+*.pdf binary

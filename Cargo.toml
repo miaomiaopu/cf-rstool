@@ -1,0 +1,15 @@
+[package]
+name = "cf-rstool"
+version = "0.1.0"
+edition = "2024"
+dependencies = "Codeforces Tool CLI by Rust"
+
+[lib]
+name = "cft"
+path = "src/lib.rs"
+
+[[bin]]
+name = "cft"
+path = src/main.rs
+
+[dependencies]
